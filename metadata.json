@@ -1,0 +1,5 @@
+{
+  "name": "Elasticsearch Query Architect",
+  "description": "A high-end, minimalist React component for building complex Elasticsearch DSL queries with a sleek UI/UX.",
+  "requestFramePermissions": []
+}
